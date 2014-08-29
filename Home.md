@@ -27,7 +27,7 @@
 
 19. Tablice.
 20. Wyszukiwanie liniowe.
-21. Rekurencja.
+21. Rekurencja. Gry kombinatoryczne.
 22. Selection sort.
 23. Insertion sort.
 24. Bubble sort.
@@ -48,3 +48,4 @@
 1. [Konwersja pomiędzy układami pozycyjnymi - dwójkowym, dziesiętnym i szesnastkowym](https://github.com/anagorko/algorytmika/wiki/Konwersja).
 2. Kryptografia (szyfr Cezara i Vigenere'a)
 3. Kompresja tekstu.
+4. Gry kombinatoryczne.
