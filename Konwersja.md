@@ -1,2 +1,2 @@
-# Układy pozycyjne - dwójkowy, dziesiętny i szesnatkowy
+# Układy pozycyjne - dwójkowy, dziesiętny i szesnastkowy
 
