@@ -45,6 +45,6 @@
 
 ## Projekty
 
-1. Konwersja pomiędzy układami pozycyjnymi - dwójkowym, dziesiętnym i szesnastkowym.
+1. [Konwersja pomiędzy układami pozycyjnymi - dwójkowym, dziesiętnym i szesnastkowym](https://github.com/anagorko/algorytmika/wiki/Konwersja).
 2. Kryptografia (szyfr Cezara i Vigenere'a)
 3. Kompresja tekstu.
