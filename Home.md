@@ -1,25 +1,36 @@
 # Algorytmika I
 ## Przedmiot uzupełniający dla II klasy liceum
 
+Zakładana jest wcześniejsza znajomość podstaw algorytmiki (w zakresie realizowanym podczas zajęć Live Computing) oraz Scratch'a.
+
 ## Tematy zajęć
 
-1. Układ dwójkowy, dziesiętny i szesnastkowy.
-2. Reprezentacja tekstu. Kody ASCII. Kryptografia.
-3. Reprezentacja obrazu. Kompresja.
+### Wykład 1
 
-4. Pseudokod. Algorytm i jego reprezentacja w różnych językach programowania. (3x+1)
-5. Złożoność obliczeniowa.
-6. Wątki i zdarzenia
-7. Kod źródłowy. Kompilator. Biblioteki.
-8. Linux i linia komend - narzędzia.
+1. Układ dwójkowy, dziesiętny i szesnastkowy. Algorytmy konwersji.
+1. Reprezentacja tekstu. Kody ASCII. Szyfr Cezara.
+1. Reprezentacja obrazu. Kompresja.
+1. Pseudokod. Algorytm i jego reprezentacja w różnych językach programowania. (3x+1)
+1. Złożoność obliczeniowa.
+1. Scratch. Wątki i zdarzenia.
+1. Struktura programu w C++.
+1. Instrukcje warunkowe.
+1. Pętle.
+1. Wyrażenia logiczne. Operatory.
+1. Instrukcja wyboru.
+1. Funkcje.
+1. Typy proste.
+1. Standardowe wejście i wyjście.
+1. Kod źródłowy. Kompilator. Biblioteki.
 
-9. Wyrażenia logiczne. Operatory.
-10. Instrukcje warunkowe.
-11. Instrukcja wyboru.
-12. Pętle.
-13. Funkcje.
+### Laboratorium 1
 
-14. Standardowe wejście i wyjście.
+1. Linux i linia komend - narzędzia.
+1. Kompilator g++.
+1. Projekt - konwersja.
+
+### Wykład 2
+
 15. Pamięć komputera. Typy. Konwersja typów.
 16. Liczby zmiennoprzecinkowe.
 17. Zasięg. Przesłanianie zmiennych.
