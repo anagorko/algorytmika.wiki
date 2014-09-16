@@ -13,3 +13,9 @@ Celem dzisiejszych zajęć jest przećwiczenie tworzenia i uruchamiania program�
 4. Zmienne i podstawienia.
 
 5. Instrukcja warunkowa.
+
+## Do domu
+
+Wykonanie ćwiczeń ze stron "Wejście-wyjście", "Zmienne i podstawienia" (ćwiczenia 1-4) oraz "Instrukcja warunkowa" (łącznie 19 zadań).
+
+Wszystkie rozwiązania należy opublikować w repozytorium.
