@@ -22,7 +22,7 @@ Instrukcja if ( ... ) { ... } else { ... }
 
 ## Instrukcje warunkowe 
 
-1. Co wypisze program:
+Co wypisze program?
  
       int t = 7;
       if (t < 0) {
@@ -31,7 +31,7 @@ Instrukcja if ( ... ) { ... } else { ... }
           cout << "Jest odwilż.";
       }
 
-1. Co wypisze poniższy program?
+Co wypisze poniższy program?
 
     lat=2,t=10,t=15it=35?
     if (t < 5) {
@@ -46,7 +46,7 @@ Instrukcja if ( ... ) { ... } else { ... }
       cout << "Załóż kurtkę.";
     }
 
-3. Poniższy program przeprowadza test z matematyki. Stwórz podobny test ze swojego ulubionego przedmiotu.
+Poniższy program przeprowadza test z matematyki. Stwórz podobny test ze swojego ulubionego przedmiotu.
 
     int w = 0; // wynik
     int o; // odpowiedź
