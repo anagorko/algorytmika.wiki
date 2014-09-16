@@ -1,4 +1,4 @@
-# Zmienne
+# Zmienne i podstawienia
 
 ## Podstawienia
 
