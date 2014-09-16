@@ -24,12 +24,12 @@ Instrukcja if ( ... ) { ... } else { ... }
 
 1. Co wypisze program:
  
-    int t = 7;
-    if (t < 0) {
-      cout << "Jest mróz.");
-    } else {
-      cout << "Jest odwilż.";
-    }
+      int t = 7;
+      if (t < 0) {
+          cout << "Jest mróz.");
+      } else {
+          cout << "Jest odwilż.";
+      }
 
 1. Co wypisze poniższy program?
 
