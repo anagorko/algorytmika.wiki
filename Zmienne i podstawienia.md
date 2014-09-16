@@ -90,6 +90,26 @@ cout << "Podaj drugą liczbę: ";
 cin >> b;
 cout << "Średnia tych liczb to " << ((a+b)/2);
 ```
+
+## Stałe
+
+```c++
+const double pi =  3.1415926535;
+
+int main()
+{
+        double r;
+
+        cout << "Podaj długość promienia koła: ";
+        cin >> r;
+
+        cout << "Obwód koła: " << (2 * pi * r) << endl;
+        cout << "Pole koła: " << (pi * r * r) << endl;
+
+        return 0; 
+}
+```
+
 ## Ćwiczenia
 
 1. Oceny Konrada z matematyki to 3, 4, 2, 5, 3, 4. Napisz program obliczający jego średnią ocen. (konrad.cpp)
