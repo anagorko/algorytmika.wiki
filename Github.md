@@ -18,3 +18,5 @@ Wpisz w terminalu ' git clone https://github.com/anagorko/algorytmika.git '
 ### ' git commit -m "tekst" ' 
 
 ### ' git push ' 
+
+W RAZIE PROBLEMÓW WEJDŹ NA STRONĘ -> [http://pl.wikibooks.org/wiki/Git/Przypadki](http://pl.wikibooks.org/wiki/Git/Przypadki)
