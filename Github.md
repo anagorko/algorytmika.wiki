@@ -14,8 +14,7 @@ Wpisz w terminalu ' git clone https://github.com/anagorko/algorytmika.git '
 ## PODSTAWOWE KOMENDY GIT
 
 ### ' git pull ' 
-uaktualnia lokalne repozytorium
+
 ### ' git commit -m "tekst" ' 
-dodaje komentarz do wysyłanej zawartości
+
 ### ' git push ' 
-wysyła zawartość lokalnego repozytorium na serwer internetowy
