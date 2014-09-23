@@ -35,13 +35,20 @@ while (i <= 10) {
 
 **Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby parzyste od `0` do `100`.
 
-## Ćwiczenia
+## Zadania
 
-1. [[Pierwsza karta pracy z pętli|https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_1.pdf]]
+# Zadanie: nieparzyste przodem
 
-2. [[Druga karta pracy z pętli|https://github.com/anagorko/kinf/blob/master/podstawy/petle/petle_2.pdf]]
+Napisz program, który wyświetla na ekranie najpierw liczby nieparzyste od 1 do 99, a następnie liczby parzyste od 2 do 100.
 
-3. [[Ćwiczenia z pętli|cwiczenia petle]]
+# Zadanie: foo
+
+Napisz program, który wyświetla liczby od 1 do 100, ale każdą liczbę podzielną przez
+3 zastępując tekstem „foo”.
+
+# Zadanie: foobar
+
+Napisz program, który wyświetla liczby od 1 do 100, zamiast liczb podzielnych przez 3 wypisując „foo”, zamiast liczby podzielnych przez 3 ale nie podzielnych przez 5 wypisując „bar” a zamiast liczb podzielnych przez 3 i przez 5 wypisując „foobar”.
 
 # Zadanie: suma liczb
 
