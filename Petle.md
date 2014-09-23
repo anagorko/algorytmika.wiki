@@ -26,7 +26,19 @@ int i = 1;
 
 while (i <= 10) {
     cout << i << " ";
+    i++;
 }
+```
+
+To samo za pomocą do ... while:
+
+```c++
+int i = 1;
+
+do {
+    cout << i << " ";
+    i++;
+} while { i <= 10; }
 ```
 
 **Ćwiczenie**: zmodyfikuj powyższy program (obie wersje) tak, by wypisywał liczby od `0` do `100`.
@@ -36,6 +48,16 @@ while (i <= 10) {
 **Ćwiczenie**: zmodyfikuj powyższy program (obie wersje) tak, by wypisywał liczby parzyste od `0` do `100`.
 
 ## Zadania
+
+# Zadanie: witamy na pokładzie!
+
+Napisz program wyświetlający n razy (trzeba zapytać o n) napis „Witamy na pokładzie!”, za pomocą 
+
+1. pętli for
+
+1. pętli while
+
+1. pętli do ... while
 
 # Zadanie: nieparzyste przodem
 
@@ -53,6 +75,18 @@ Napisz program, który wyświetla liczby od 1 do 100, zamiast liczb podzielnych 
 # Zadanie: suma liczb
 
 Napisz program obliczający sumę liczb nieparzystych mniejszych od miliarda.
+
+# Zadanie: suma liczb II
+
+Napisz program, który pyta o liczbę n a następnie o n liczb, których sumę wyświetla na ekranie.
+
+# Zadanie: średnia
+
+Napisz program jak wyżej, ale obliczający średnią arytmetyczną podanych liczb.
+
+# Zadanie: najmniejsza i największa
+
+Napisz program jak wyżej, ale obliczący najmniejszą i największą z podanych liczb.
 
 # Zadanie: suma liczb II
 
