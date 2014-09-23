@@ -8,6 +8,16 @@ Print Working Directory. Wyświetla nazwę bieżącego katalogu.
 
 LiSt . Wyświetla zawartość katalogu. Komenda 'ls -l wyswietla zawartość katalogu i jej informacje szczegółowe
 
+## history
+
+## mkdir
+
+## cd
+
+## rm
+
+## rmdir
+
 
 
 ###kolory informacji zwrotnych
