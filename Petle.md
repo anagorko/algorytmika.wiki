@@ -70,7 +70,7 @@ Napisz program, który wyświetla liczby od 1 do 100, ale każdą liczbę podzie
 
 # Zadanie: foobar
 
-Napisz program, który wyświetla liczby od 1 do 100, zamiast liczb podzielnych przez 3 wypisując „foo”, zamiast liczby podzielnych przez 3 ale nie podzielnych przez 5 wypisując „bar” a zamiast liczb podzielnych przez 3 i przez 5 wypisując „foobar”.
+Napisz program, który wyświetla liczby od 1 do 100, zamiast liczb podzielnych przez 3 wypisując „foo”, zamiast liczby podzielnych przez 5 wypisując „bar” a zamiast liczb podzielnych przez 3 i przez 5 wypisując „foobar”.
 
 # Zadanie: suma liczb
 
