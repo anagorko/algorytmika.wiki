@@ -1,5 +1,9 @@
 # Zajęcia
 
+## 23 września
+
+Tematy: pętle, napisy, tablice.
+
 ## 16 września
 
 Celem dzisiejszych zajęć jest przećwiczenie tworzenia i uruchamiania programów w dwóch środowiskach (g++ i ZR). Tematy: wejście-wyjście, zmienne, wyrażenia, instrukcja warunkowa, kompilacja (g++ i ZR), obsługa repozytorium.
