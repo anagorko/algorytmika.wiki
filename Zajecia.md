@@ -2,7 +2,11 @@
 
 ## 23 września
 
-Tematy: pętle, napisy, tablice.
+[Pętle](https://github.com/anagorko/algorytmika/wiki/Petle) i [napisy](https://github.com/anagorko/algorytmika/wiki/Napisy].
+
+### Do domu
+
+Wykonanie i umieszczenie w repozytorium zadań z tematów pętle i napisy.
 
 ## 16 września
 
@@ -18,7 +22,7 @@ Celem dzisiejszych zajęć jest przećwiczenie tworzenia i uruchamiania program�
 
 5. Instrukcja warunkowa.
 
-## Do domu
+### Do domu
 
 Wykonanie ćwiczeń ze stron "Wejście-wyjście", "Zmienne i podstawienia" (ćwiczenia 1-4) oraz "Instrukcja warunkowa" (łącznie 19 zadań).
 
