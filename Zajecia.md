@@ -2,7 +2,7 @@
 
 ## 23 września
 
-[Pętle](https://github.com/anagorko/algorytmika/wiki/Petle) i [napisy](https://github.com/anagorko/algorytmika/wiki/Napisy].
+[Pętle](https://github.com/anagorko/algorytmika/wiki/Petle) i [napisy](https://github.com/anagorko/algorytmika/wiki/Napisy).
 
 ### Do domu
 
