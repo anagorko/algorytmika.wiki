@@ -29,11 +29,11 @@ while (i <= 10) {
 }
 ```
 
-**Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby od `0` do `100`.
+**Ćwiczenie**: zmodyfikuj powyższy program (obie wersje) tak, by wypisywał liczby od `0` do `100`.
 
-**Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby od `100` do `0`.
+**Ćwiczenie**: zmodyfikuj powyższy program (obie wersje) tak, by wypisywał liczby od `100` do `0`.
 
-**Ćwiczenie**: zmodyfikuj powyższy program tak, by wypisywał liczby parzyste od `0` do `100`.
+**Ćwiczenie**: zmodyfikuj powyższy program (obie wersje) tak, by wypisywał liczby parzyste od `0` do `100`.
 
 ## Zadania
 
