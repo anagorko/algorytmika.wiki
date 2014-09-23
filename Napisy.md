@@ -10,7 +10,7 @@ Co trzeba wiedzieć (wyjaśnione na zajęciach): klasa string, [], .length(), ko
 
 1. Napisz program, który zamienia wielkość liter w tekście (małe na wielkie, wielkie na małe - alfabet angielski).
 
-1. Napisz program odczytujący imię i nazwisko użytkownika i wypisujący jego inicjały.
+1. Napisz program odczytujący imię i nazwisko użytkownika i wypisujący jego inicjały. (Zadanie  Initializing z CS50.)
 
 1. Napisz program zliczający samogłoski (łączna liczba).
 
@@ -31,7 +31,7 @@ układ dziesiętny).
 
 ## Do poczytania
 
-## CS50
+### CS50
 
 Drugi zestaw zadań z kursu:
 
@@ -39,7 +39,7 @@ http://d2o9nyf4hwsci4.cloudfront.net/2014/fall/psets/2/pset2/pset2.html
 
 w szczególności zadania Initializing, Hail, Caesar!
 
-## cpp0x
+### cpp0x
 
 Ze strony
 
