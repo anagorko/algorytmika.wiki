@@ -8,6 +8,8 @@
 
 Wykonanie i umieszczenie w repozytorium zadań z tematów pętle i napisy.
 
+Proszę zapoznać się z [typami prostymi i operatorami](https://github.com/anagorko/algorytmika/wiki/Typy-proste-i-operatory).
+
 ## 16 września
 
 Celem dzisiejszych zajęć jest przećwiczenie tworzenia i uruchamiania programów w dwóch środowiskach (g++ i ZR). Tematy: wejście-wyjście, zmienne, wyrażenia, instrukcja warunkowa, kompilacja (g++ i ZR), obsługa repozytorium.
