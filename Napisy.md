@@ -6,7 +6,9 @@ Co trzeba wiedzieć (wyjaśnione na zajęciach): klasa string, [], .length(), ko
 
 1. Napisz program, który pyta użytkownika o imię i na podstawie ostatniej litery imienia zgaduje jego płeć.
 
-1. Napisz program sprawdzający hasło (hasłem jest oczywiście "mellon"). 3. Napisz program szyfrujący tekst szyfrem Cezara.
+1. Napisz program sprawdzający hasło (hasłem jest oczywiście "mellon"). 
+
+3. Napisz program szyfrujący tekst szyfrem Cezara.
 
 1. Napisz program, który zamienia wielkość liter w tekście (małe na wielkie, wielkie na małe - alfabet angielski).
 
