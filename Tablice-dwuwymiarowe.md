@@ -22,11 +22,11 @@ Napisz program, który wyzeruje zawartość tablicy t. Musisz użyć pętli a ni
 Napisz program, który wypełni tablicę t elementami
 
 ```
-1 0 0 0  0
-0 4 0 0  0
-0 0 9 0  0
-0 0 0 16 0
-0 0 0 0  25
+1  0  0  0  0
+0  4  0  0  0
+0  0  9  0  0
+0  0  0  16 0
+0  0  0  0  25
 ```
 
 Do wypełnienia musisz użyć pętli a nie statycznej inicjalizacji pokazanej wyżej.
