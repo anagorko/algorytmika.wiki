@@ -8,7 +8,7 @@ http://main.edu.pl/pl/archive/oig/4/pro
 
 # Projekt - kalkulator (odwrotna notacja polska)
 
->Odwrotna Notacja Polska (ONP) jest to sposób zapisu wyrażeń arytmetycznych, w którym znaki wykonywanych >operacji umieszczane są po argumentach, a nie między nimi. Odwrotna notacja polska została opracowana >przez australijskiego naukowca Charlesa Hamblina jako „odwrócenie” beznawiasowej notacji polskiej Jana >Łukasiewicza na potrzeby zastosowań informatycznych. Hamblin sugerował, aby notację tę nazwać >"Azciweisakul notation" (Notacja Azciweisakuł – „Łukasiewicza” pisane od tyłu). (za wikipedią)
+>Odwrotna Notacja Polska (ONP) jest to sposób zapisu wyrażeń arytmetycznych, w którym znaki wykonywanych operacji umieszczane są po argumentach, a nie między nimi. Odwrotna notacja polska została opracowana przez australijskiego naukowca Charlesa Hamblina jako „odwrócenie” beznawiasowej notacji polskiej Jana Łukasiewicza na potrzeby zastosowań informatycznych. Hamblin sugerował, aby notację tę nazwać "Azciweisakul notation" (Notacja Azciweisakuł – „Łukasiewicza” pisane od tyłu). (za Wikipedią)
 
 W notacji tej 1 + 2 zapisujemy jako 1  2 +, najpierw pisząc liczby, a dopiero później działanie, które na nich wykonujemy. Działanie 1  2  3 + * odczytujemy od lewej do prawej, symbol + stosując do bezpośrednio poprzedzających liczb 2 i 3, a symbol * do liczby 1 i wyniku poprzedniego działania:
 
