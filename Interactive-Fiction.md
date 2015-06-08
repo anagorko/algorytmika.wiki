@@ -6,7 +6,7 @@
 
 ## Kontekst
 
-* [[A very short history of text adventure games|http://www.leelaughead.com/2012/08/07/a-very-short-history-of-text-adventure-games/]
+* [[A very short history of text adventure games|http://www.leelaughead.com/2012/08/07/a-very-short-history-of-text-adventure-games/]]
 
 ## Zrób to sam
 
