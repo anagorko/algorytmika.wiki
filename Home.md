@@ -1,4 +1,7 @@
 # Algorytmika I
+
+13 XI 2015: (Prefix Sums)[Prefix Sums]
+
 ## Przedmiot uzupełniający dla II klasy liceum
 
 Zakładana jest wcześniejsza znajomość podstaw algorytmiki (w zakresie realizowanym podczas zajęć Live Computing) oraz Scratch'a.
