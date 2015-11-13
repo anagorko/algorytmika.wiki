@@ -1,6 +1,6 @@
 # Algorytmika I
 
-13 XI 2015: (Prefix Sums)[Prefix Sums]
+13 XI 2015: [Prefix Sums](Prefix Sums)
 
 ## Przedmiot uzupełniający dla II klasy liceum
 
